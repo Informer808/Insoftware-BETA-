@@ -1,0 +1,12 @@
+renderer=directx11
+grafikpaket=standard
+instanz=standard
+aufloesung=1280x720
+welt=klassisch
+winter=an
+wetter=klar
+shader=standard
+mp=aus
+mp_raum=808
+mp_ip=
+mp_name=MANUEL808

@@ -1,0 +1,14 @@
+{
+  "name": "Nacht-Neon",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Neon-Lichter, dunkler Himmel, mehr Sterne.",
+  "flugzeug": {},
+  "map": {
+    "tageszeit": "nacht"
+  },
+  "grafik": {
+    "neon": true,
+    "sterne": 3.0
+  }
+}

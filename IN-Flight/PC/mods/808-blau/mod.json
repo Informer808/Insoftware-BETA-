@@ -1,0 +1,15 @@
+{
+  "name": "808-Blau",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Leuchtend blaue 808-Lackierung mit LED-Streifen-Look.",
+  "flugzeug": {
+    "farbe": [
+      0.05,
+      0.65,
+      1.0
+    ]
+  },
+  "map": {},
+  "grafik": {}
+}

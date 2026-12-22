@@ -1,0 +1,16 @@
+{
+  "name": "Rotes Flugzeug",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Faerbt das Flugzeug rot und erhoeht den Schub leicht.",
+  "flugzeug": {
+    "farbe": [
+      1,
+      0.15,
+      0.15
+    ],
+    "schub_faktor": 1.15
+  },
+  "map": {},
+  "grafik": {}
+}

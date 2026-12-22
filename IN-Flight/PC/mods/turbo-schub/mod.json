@@ -1,0 +1,12 @@
+{
+  "name": "Turbo-Schub",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Deutlich mehr Schub und hoehere Hoechstgeschwindigkeit.",
+  "flugzeug": {
+    "schub_faktor": 1.45,
+    "max_geschwindigkeit_faktor": 1.3
+  },
+  "map": {},
+  "grafik": {}
+}

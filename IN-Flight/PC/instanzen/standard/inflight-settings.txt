@@ -1,0 +1,4 @@
+volle_kontrolle=0
+stall=1
+traegheit=1
+trick_punkte=0

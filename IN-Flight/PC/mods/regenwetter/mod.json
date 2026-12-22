@@ -1,0 +1,13 @@
+{
+  "name": "Regenwetter",
+  "autor": "Informer808",
+  "version": "1.1",
+  "beschreibung": "Leichter Regen mit guter Sicht (nicht uebertrieben). Wetter auch im Menue/Launcher waehlbar.",
+  "flugzeug": {},
+  "map": {
+    "wetter": "regen"
+  },
+  "grafik": {
+    "nebel": 1.6
+  }
+}

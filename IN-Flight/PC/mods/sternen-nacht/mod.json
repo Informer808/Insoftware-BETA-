@@ -1,0 +1,13 @@
+{
+  "name": "Sternen-Nacht",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Nachtflug mit extra vielen Sternen.",
+  "flugzeug": {},
+  "map": {
+    "tageszeit": "nacht"
+  },
+  "grafik": {
+    "sterne": 3.0
+  }
+}

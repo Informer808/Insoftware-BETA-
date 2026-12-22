@@ -1,0 +1,15 @@
+{
+  "name": "Gold-Flugzeug",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Goldene Akzente an Leitwerk, Winglets und Triebwerken.",
+  "flugzeug": {
+    "farbe": [
+      0.98,
+      0.76,
+      0.18
+    ]
+  },
+  "map": {},
+  "grafik": {}
+}

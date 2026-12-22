@@ -1,0 +1,9 @@
+{
+  "app": "IN-Flight",
+  "version": "V2 Beta",
+  "build": 2026122201,
+  "setup": "IN-Flight-Setup.exe",
+  "setup_url": "IN-Flight-Setup.exe",
+  "size": 0,
+  "sha256": ""
+}

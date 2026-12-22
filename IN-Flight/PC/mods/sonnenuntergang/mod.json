@@ -1,0 +1,11 @@
+{
+  "name": "Sonnenuntergang",
+  "autor": "Informer808",
+  "version": "1.0",
+  "beschreibung": "Startest du immer im warmen Abendlicht.",
+  "flugzeug": {},
+  "map": {
+    "tageszeit": "abend"
+  },
+  "grafik": {}
+}
